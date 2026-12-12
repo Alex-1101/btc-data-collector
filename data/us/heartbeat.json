@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-12T11:58:52+00:00",
+ "ran_at": "2026-12-12T17:08:54+00:00",
  "sources": {
   "SPY": "ok yahoo +0 last=2026-12-11",
   "QQQ": "ok yahoo +0 last=2026-12-11",
@@ -38,8 +38,8 @@
   "META": "ok yahoo +0 last=2026-12-11",
   "TSLA": "ok yahoo +0 last=2026-12-11",
   "BRK-B": "ok yahoo +0 last=2026-12-11",
-  "BTC-USD": "ok yahoo +1 last=2026-12-12",
-  "ETH-USD": "ok yahoo +1 last=2026-12-12",
+  "BTC-USD": "ok yahoo +0 last=2026-12-12",
+  "ETH-USD": "ok yahoo +0 last=2026-12-12",
   "UPRO": "ok yahoo +0 last=2026-12-11",
   "TQQQ": "ok yahoo +0 last=2026-12-11",
   "TMF": "ok yahoo +0 last=2026-12-11",
